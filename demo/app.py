@@ -1,6 +1,8 @@
 import streamlit as st
 import requests
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="Movie Recommender Demo", layout="centered")
 st.title("🎬 Real-Time Movie Recommendation System")
 st.write("Personalized recommendations powered by collaborative filtering and ANN search.")
