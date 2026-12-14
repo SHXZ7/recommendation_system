@@ -8,8 +8,6 @@ from pydantic import BaseModel
 from datetime import datetime
 import random
 
-import utils.transport
-import utils.session
 app = FastAPI(title="Real-Time Recommendation API")
 
 DATA_DIR = Path("data/processed")
